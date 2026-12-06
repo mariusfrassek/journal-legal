@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Support – journal App</title>
+    <title>Support – build.</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e8e8e8; min-height: 100vh; }
@@ -38,8 +38,8 @@
         <a href="index.html" class="back">← Zurück</a>
 
         <div class="app-header">
-            <img src="logo.png" alt="journal Logo" style="width: 80px; height: 80px; border-radius: 20px; display: block; margin: 0 auto 16px auto;">
-            <div class="app-name">journal</div>
+            <img src="logo.png" alt="build. Logo" style="width: 80px; height: 80px; border-radius: 20px; display: block; margin: 0 auto 16px auto;">
+            <div class="app-name">build.</div>
             <div class="app-sub">dein Weg, dein Plan</div>
         </div>
 
@@ -49,162 +49,133 @@
         <h2>Häufige Fragen</h2>
 
         <div class="faq-item">
-            <div class="faq-q">Wie funktioniert der iCloud Sync?</div>
+            <div class="faq-q">Wo liegen meine Daten?</div>
             <div class="faq-a">
-                Die App synchronisiert deine Daten automatisch über Apple CloudKit in deine private iCloud-Datenbank.
-                Voraussetzung: Du bist auf deinem iPhone mit deiner Apple ID angemeldet und iCloud ist aktiviert.
-                Die Synchronisation erfolgt im Hintergrund – nach einer Neuinstallation kann es einige Sekunden dauern,
-                bis alle Daten wiederhergestellt sind. Der Entwickler hat keinen Zugriff auf deine iCloud-Daten.
+                Deine Einträge liegen auf deinem iPhone und – wenn iCloud aktiv ist – in deiner <strong>privaten iCloud</strong>. Die App synchronisiert sie automatisch zwischen deinen Geräten; nach einer Neuinstallation kann es etwas dauern, bis alles wieder da ist. Der Entwickler hat keinen Zugriff auf deine iCloud-Daten. Was du in der Community teilst, sehen die Personen, die dir folgen. Fotos und Videos deiner Trainings zählen gegen deinen iCloud-Speicher. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Wie sichere oder exportiere ich meine Daten?</div>
+            <div class="faq-a">
+                Tab <strong>Du › Zahnrad (Einstellungen) › Deine Daten › Daten exportieren</strong>. Du erhältst eine Sicherungsdatei (JSON), die du z. B. in „Dateien“ speichern kannst. Videos sind nur als Standbild enthalten, Community-Daten nicht. Mit <strong>Daten importieren</strong> an derselben Stelle spielst du eine Sicherung wieder ein.
             </div>
         </div>
 
         <div class="faq-item">
             <div class="faq-q">Wie lösche ich alle meine Daten?</div>
             <div class="faq-a">
-                Gehe in der App zu <strong>Profil → Alle Daten zurücksetzen</strong>. Damit werden alle lokal
-                gespeicherten Journal-Einträge, Habits, Ziele und Fortschrittsdaten unwiderruflich gelöscht.
-                Für iCloud-Daten: iOS Einstellungen → [Dein Name] → iCloud → Speicher verwalten → journal → Daten löschen.
+                <strong>Du › Einstellungen › Deine Daten › Alle Daten löschen</strong>. Damit werden deine Daten auf dem iPhone und in deiner iCloud gelöscht – auch deine Community-Daten (Profil, Benutzername, Beiträge, Kommentare, Reaktionen, Challenges). Vorher kannst du einen Export anlegen. Daten in Apple Health bleiben erhalten; die löschst du in der Health-App. Was sich in der App nicht löschen lässt (z. B. abgegebene Meldungen), löschen wir auf Anfrage an <a href="mailto:support.buildapp@gmail.com">support.buildapp@gmail.com</a>.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Warum werden mein Level und meine XP nicht angezeigt?</div>
+            <div class="faq-q">Was ist build. Premium und wie kündige ich?</div>
             <div class="faq-a">
-                Level und XP werden durch Aktivitäten in der App verdient: Journal-Einträge erstellen,
-                Habits abhaken und Ziele erreichen. Nach einer Neuinstallation kann es einige Sekunden dauern,
-                bis die Daten aus iCloud wiederhergestellt werden. Falls das Problem bestehen bleibt,
-                schreib uns an <a href="mailto:marius.frassek10@web.de">marius.frassek10@web.de</a>.
+                build. Premium ist das Abo der App. Es enthält den <strong>Coach</strong> (Gespräche, „Erzähl mir deinen Tag“, „Dein Sonntag“, Trainings-Notizen, Buch-Zusammenfassungen) und den <strong>Foto-Scan</strong> für deine Ernährung. Das Abo läuft über den App Store und verlängert sich monatlich automatisch. Kündigen: <strong>Du › Einstellungen › build. Premium</strong> (öffnet die Abo-Verwaltung von Apple) oder iOS-Einstellungen › [Dein Name] › Abonnements. Nach einem Gerätewechsel: im Premium-Fenster auf <strong>Käufe wiederherstellen</strong> tippen.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Wie aktiviere ich Push-Benachrichtigungen?</div>
+            <div class="faq-q">Wie funktioniert die KI und wie widerrufe ich meine Zustimmung?</div>
             <div class="faq-a">
-                Öffne die App und gehe zu <strong>Journal → Einstellungen → Benachrichtigungen</strong>.
-                Dort kannst du Morgen- und Abenderinnerungen sowie wöchentliche Planungserinnerungen
-                aktivieren und die Zeiten anpassen. Falls du die Berechtigung abgelehnt hast, gehe zu
-                iOS Einstellungen → journal → Mitteilungen und aktiviere sie dort.
+                Coach, Foto-Scan und Buch-Zusammenfassung nutzen Claude, die KI von Anthropic. Bevor zum ersten Mal etwas gesendet wird, fragt die App nach deiner Zustimmung. Widerrufen kannst du sie jederzeit unter <strong>Du › Einstellungen › Privatsphäre › KI von Anthropic</strong>. Welche Daten jeweils gesendet werden, steht in Abschnitt 5 der <a href="datenschutz.html">Datenschutzerklärung</a>.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Sind meine Daten sicher?</div>
+            <div class="faq-q">Wie funktioniert der Foto-Scan und wie genau ist er?</div>
             <div class="faq-a">
-                Ja. Deine Daten werden lokal auf deinem Gerät und optional in deiner privaten
-                iCloud-Datenbank gespeichert. Es gibt kein Tracking und keine Werbung. Wenn du Coach
-                oder Foto-Logging (build. Premium) nutzt, werden die dafür nötigen Daten über einen Server
-                des Entwicklers an die Claude-API von Anthropic gesendet, um die Antwort bzw. Schätzung zu
-                erzeugen – build. speichert dabei weder Nachrichten noch Fotos; Anthropic löscht sie laut
-                eigener Richtlinie innerhalb von 30 Tagen. Außerdem fragen Barcode-Scan (Open Food Facts)
-                und Buchcover-Suche (Google Books) externe Datenbanken ab, und die Community-Funktionen
-                nutzen Apple iCloud. Der Entwickler hat keinen Zugriff auf deine iCloud-Daten.
-                Weitere Details findest du in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.
+                Tippe in der Lebensmittel-Suche auf das Kamera-Symbol und fotografiere deine Mahlzeit (oder wähle ein Foto). Das Foto wird verkleinert an die KI gesendet, die Lebensmittel, Mengen und Nährwerte schätzt. Die Werte sind <strong>Schätzungen</strong> – prüfe sie vor dem Speichern. Genauer wird es mit dem Hinweisfeld, z. B. „halbe Portion“ oder „Reis ca. 150 g“. Pro Tag sind bis zu 15 Fotos möglich; der Zähler springt um Mitternacht deutscher Zeit zurück. Das Foto wird weder in der App noch auf dem Server von build. gespeichert.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Was ist build. Premium?</div>
+            <div class="faq-q">Wie melde oder blockiere ich jemanden?</div>
             <div class="faq-a">
-                build. Premium ist das Abo der App. Es enthält den <strong>persönlichen Coach</strong>
-                (Gespräche, Impulse, Buch-Zusammenfassungen, Hilfe bei deinen Zielen) und das
-                <strong>Foto-Logging</strong> für deine Ernährung. Das Abo verlängert sich monatlich
-                automatisch und lässt sich jederzeit in den iOS-Einstellungen unter
-                <strong>[Dein Name] → Abonnements</strong> kündigen.
+                Tippe beim Beitrag, Kommentar oder Profil auf das Menü und wähle <strong>Melden</strong> oder <strong>Melden und blockieren</strong>. Gemeldete Inhalte werden für dich sofort ausgeblendet, wir prüfen Meldungen innerhalb von 24 Stunden. Blockierte Personen und ausgeblendete Inhalte findest du unter <strong>Du › Einstellungen › Privatsphäre › Blockiert</strong> bzw. <strong>Gemeldete Inhalte</strong>. Bei Fragen oder gegen eine Sperre: <a href="mailto:support.buildapp@gmail.com">support.buildapp@gmail.com</a>.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Wie funktioniert das Foto-Logging?</div>
+            <div class="faq-q">Welche Regeln gelten in der Community?</div>
             <div class="faq-a">
-                Tippe in der Lebensmittel-Suche auf das Kamera-Symbol und fotografiere deine Mahlzeit
-                (oder wähle ein Foto aus der Mediathek). Das Foto wird verkleinert an eine KI gesendet,
-                die die Lebensmittel erkennt und Mengen sowie Nährwerte schätzt. Du siehst danach eine
-                Liste, die du prüfen, anpassen und dann speichern kannst. Das Foto selbst wird weder
-                in der App noch auf dem Server von build. gespeichert.
+                Die Community ist ab 16 Jahren. Es gelten die <a href="nutzungsbedingungen.html">Nutzungsbedingungen und Community-Regeln</a> – fair und respektvoll, nur eigene Inhalte, keine Werbung, null Toleranz für anstößige Inhalte. Vor dem ersten Teilen oder Kommentieren bestätigst du, dass du mindestens 16 bist, und stimmst ihnen zu. Du findest sie jederzeit unter <strong>Du › Einstellungen › Privatsphäre › Community-Regeln</strong>.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Wie genau ist das Foto-Logging?</div>
+            <div class="faq-q">Wer sieht meine Trainings und meinen Standort?</div>
             <div class="faq-a">
-                Die Werte sind <strong>Schätzungen</strong> – die KI sieht nur das Foto und kann
-                versteckte Zutaten wie Öl, Butter oder Soßen nur vermuten. Prüfe die Mengen deshalb vor
-                dem Speichern und passe sie bei Bedarf an. Genauer wird es, wenn du das
-                <strong>Hinweisfeld</strong> nutzt, z. B. „halbe Portion“, „mit Sahnesoße“ oder
-                „Reis ca. 150 g“. Geschätzte Einträge sind im Tageslog mit „≈“ markiert.
+                Nur Personen, deren Folge-Anfrage du bestätigt hast, sehen deine geteilten Beiträge. Start und Ziel werden auf geteilten Strecken verborgen (<strong>Du › Einstellungen › Privatsphäre › Start und Ziel verbergen</strong>). „Live zeigen“ während eines Trainings ist standardmäßig aus und endet automatisch mit dem Training. Ob du in der Monatsliste Laufen erscheinst und wer dich markieren darf, stellst du ebenfalls unter Privatsphäre ein.
             </div>
         </div>
 
         <div class="faq-item">
-            <div class="faq-q">Warum kann ich nur 15 Fotos pro Tag auswerten?</div>
+            <div class="faq-q">Wie stelle ich Mitteilungen, Design und Sprache ein?</div>
             <div class="faq-a">
-                Jede Auswertung nutzt ein aufwendiges KI-Modell. Damit build. Premium für alle
-                bezahlbar bleibt, gibt es ein Tageslimit von 15 Fotos. Der Zähler springt um
-                <strong>Mitternacht deutscher Zeit</strong> zurück. Bis dahin kannst du dein Essen
-                weiterhin über die Suche, den Barcode-Scanner oder per Beschreibung eintragen.
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q">Warum bricht mein Streak ab, obwohl ich aktiv war?</div>
-            <div class="faq-a">
-                Ein Streak wird gezählt, wenn du an einem Tag entweder eine Tagesplanung oder
-                Tagesreflexion erstellst ODER mindestens ein Habit abhakst. Wichtig: Einträge die
-                älter als 3 Tage sind, zählen nicht mehr für den Streak. Überprüfe in der App unter
-                <strong>Home → Streak</strong> welche Tage gezählt wurden.
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q">Wie verknüpfe ich Tagesziele mit Jahreszielen?</div>
-            <div class="faq-a">
-                In der Tagesplanung kannst du bei jedem Ziel auf das Zahnrad-Symbol tippen.
-                Dort findest du die Option "Mit Jahresziel verknüpfen". Wähle eines deiner
-                Jahresziele aus – das Tagesziel wird dann mit dem entsprechenden Lebensbereich
-                verknüpft und in den Statistiken berücksichtigt.
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q">Wie wechsle ich zwischen Hell- und Dunkelmodus?</div>
-            <div class="faq-a">
-                Öffne das Seitenmenü (linke Seite, Profilbild antippen) und tippe auf
-                <strong>Design & Sprache</strong>. Dort kannst du zwischen Hell- und Dunkelmodus
-                wechseln sowie die App-Sprache (Deutsch/Englisch) auswählen.
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q">Was ist der Unterschied zwischen Tagesplanung und Tagesreflexion?</div>
-            <div class="faq-a">
-                Die <strong>Tagesplanung</strong> ist für den Morgen gedacht: Hier planst du deine
-                Tagesziele, notierst Ideen und setzt dir Vorhaben. Die <strong>Tagesreflexion</strong>
-                ist für den Abend: Hier blickst du auf deinen Tag zurück, hältst Erfolge und
-                Erkenntnisse fest, zeigst Dankbarkeit und bewertest deinen Tag.
+                <strong>Du › Einstellungen › Mitteilungen</strong> (Tagesplanung, Tagesreflexion, Dein Sonntag, Community). Hell/Dunkel und Deutsch/Englisch stellst du direkt unter <strong>Du › Einstellungen</strong> ein. Falls du Mitteilungen abgelehnt hast: iOS-Einstellungen › build. › Mitteilungen.
             </div>
         </div>
 
         <div class="faq-item">
             <div class="faq-q">Die App verhält sich seltsam – was kann ich tun?</div>
             <div class="faq-a">
-                Versuche zunächst die App vollständig zu schließen und neu zu starten.
-                Falls das Problem weiterhin besteht, schreib uns mit einer kurzen Beschreibung
-                des Problems an <a href="mailto:marius.frassek10@web.de">marius.frassek10@web.de</a>.
-                Bitte gib dazu deine iOS-Version und die App-Version an (zu finden unter Profil → Info).
+                Schließe die App vollständig und starte sie neu. Hilft das nicht, schreib uns an <a href="mailto:support.buildapp@gmail.com">support.buildapp@gmail.com</a> mit einer kurzen Beschreibung, deiner iOS-Version und der App-Version (unter <strong>Du › Einstellungen › Über build.</strong>).
+            </div>
+        </div>
+
+        <h2>English – FAQ</h2>
+
+        <div class="faq-item">
+            <div class="faq-q">Where is my data?</div>
+            <div class="faq-a">
+                Your entries are stored on your iPhone and – if iCloud is on – in your <strong>private iCloud</strong>. The developer has no access to your iCloud data. What you share in the community is seen by the people who follow you. See the <a href="privacy.html">Privacy Policy</a>.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How do I export or delete my data?</div>
+            <div class="faq-a">
+                <strong>You › Settings (gear) › Your data</strong>: <strong>Export data</strong> creates a backup file (JSON; videos only as a still image, no community data). <strong>Delete all data</strong> deletes your data on the iPhone and in iCloud, including your community data. Apple Health data stays and is deleted in the Health app. Anything you cannot delete in the app: <a href="mailto:support.buildapp@gmail.com">support.buildapp@gmail.com</a>.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How do I cancel build. Premium?</div>
+            <div class="faq-a">
+                <strong>You › Settings › build. Premium</strong> opens Apple’s subscription management, or go to iOS Settings › [Your Name] › Subscriptions. On a new device tap <strong>Restore purchases</strong> in the Premium screen.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How do I withdraw my AI consent?</div>
+            <div class="faq-a">
+                <strong>You › Settings › Privacy › AI by Anthropic</strong>. Coach, Photo Scan and book summary use Claude by Anthropic and only send data after you agree.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">How do I report or block someone?</div>
+            <div class="faq-a">
+                Open the menu on the post, comment or profile and choose <strong>Report</strong> or <strong>Report and block</strong>. Reported content is hidden for you immediately; we review reports within 24 hours. Blocked people: <strong>You › Settings › Privacy › Blocked</strong>. The community is for people aged 16+ (you confirm this before you first share or comment) and follows our <a href="terms.html">Terms of Use</a>. Questions or appeals: <a href="mailto:support.buildapp@gmail.com">support.buildapp@gmail.com</a>.
             </div>
         </div>
 
         <div class="contact-card">
-            <h3>Noch eine Frage?</h3>
-            <p>Wir antworten in der Regel innerhalb von 1–2 Werktagen.</p>
-            <a href="mailto:marius.frassek10@web.de" class="contact-btn">✉️ &nbsp;marius.frassek10@web.de</a>
+            <h3>Noch eine Frage? · Still have a question?</h3>
+            <p>Wir antworten in der Regel innerhalb von 1–2 Werktagen. · We usually reply within 1–2 working days.</p>
+            <a href="mailto:support.buildapp@gmail.com" class="contact-btn">✉️ &nbsp;support.buildapp@gmail.com</a>
         </div>
 
         <div class="footer">
             <a href="index.html">Start</a>
             <a href="impressum.html">Impressum</a>
             <a href="datenschutz.html">Datenschutz</a>
-            <span>journal App · Oktober 2026</span>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+            <a href="terms.html">Terms of Use</a>
+            <span>build. · Dezember 2026</span>
         </div>
     </div>
 
